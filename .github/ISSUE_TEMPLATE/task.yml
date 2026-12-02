@@ -1,4 +1,5 @@
 name: Task
+projects: ["ThaagCZ/1"]
 description: Track a bounded piece of work
 body:
   - type: textarea

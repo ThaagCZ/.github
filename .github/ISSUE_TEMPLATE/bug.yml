@@ -1,4 +1,5 @@
 name: Bug
+projects: ["ThaagCZ/1"]
 description: Report reproducible incorrect behavior
 body:
   - type: textarea

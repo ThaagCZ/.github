@@ -1,4 +1,5 @@
 name: Requirement
+projects: ["ThaagCZ/1"]
 description: Capture a verifiable need before implementation work
 body:
   - type: textarea

@@ -1,4 +1,5 @@
 name: Epic
+projects: ["ThaagCZ/1"]
 description: Group related work under one outcome
 body:
   - type: textarea
