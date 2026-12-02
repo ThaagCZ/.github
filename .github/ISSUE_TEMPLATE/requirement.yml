@@ -1,0 +1,29 @@
+name: Requirement
+description: Capture a verifiable need before implementation work
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Requirement
+      description: Describe the needed behavior or constraint without prescribing a solution.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale and context
+      description: Explain who needs this and why.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: State observable evidence that the requirement is met.
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent epic
+      description: Link the parent issue if there is one.

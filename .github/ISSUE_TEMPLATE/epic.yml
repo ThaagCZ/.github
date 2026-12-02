@@ -1,0 +1,22 @@
+name: Epic
+description: Group related work under one outcome
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What result should this epic deliver?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and acceptance criteria
+      description: State the boundaries and the evidence needed to accept the result.
+    validations:
+      required: true
+  - type: textarea
+    id: child_issues
+    attributes:
+      label: Child issues
+      description: Link bounded child work issues when known.
